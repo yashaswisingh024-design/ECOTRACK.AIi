@@ -79,3 +79,29 @@ EcoTrack AI is built as a complete, robust full-stack solution. To safeguard API
                │           Google Gemini 3.5-Flash Ecosystem            │
                │             (Generative Climate Models)                │
                └────────────────────────────────────────────────────────┘
+---
+
+├── server.ts              # Express.js Server (Hosts API proxy routes & serves React dist)
+├── package.json           # Scripts & NPM package declarations
+├── tsconfig.json          # TypeScript compilation choices
+├── vite.config.ts         # Vite build configuration (Tailwind & HMR parameters)
+├── src/
+│   ├── main.tsx           # Client entry React boot loader
+│   ├── App.tsx            # Main state manager, theme handlers & route page selectors
+│   ├── index.css          # Tailwind CSS directives & custom micro-animations
+│   ├── types.ts           # Shared TypeScript models (UserProfile, EmissionLog, Badges)
+│   ├── utils.ts           # Carbon formulas, default challenge databases & seed states
+│   └── components/
+│       ├── Navigation.tsx    # Sticky top glassmorphic responsive header controls
+│       ├── LandingPage.tsx   # Visual landing with carbon offset pine tree sponsors
+│       ├── Dashboard.tsx     # Custom SVG graphs, sustainability scoring & advice lists
+│       ├── CarbonCalculator.tsx # Stepwise interactive habit mapping form 
+│       ├── AICoach.tsx       # Auto-scroll chat interface talking to Gemini API 
+│       ├── EcoChallenges.tsx # Interactive challenge check-in milestones
+│       ├── LearningCenter.tsx# Carbon science articles & playable multiple-choice quiz
+│       ├── BusinessSolutions.tsx# Team carbon accounting & ESG PDF print statements
+│       └── ContactSupport.tsx# Community suggestions comment and issue tracker
+<p align="center">
+Made with 💚 to protect our environment, powered by modern full-stack web computing.
+</p>
+---
