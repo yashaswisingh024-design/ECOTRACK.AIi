@@ -5,6 +5,10 @@
   A next-generation Carbon Accounting, Gamified Climate Action, and Scope 1-3 Sustainability Suite.<br />
   <em>Powered by React 19, Tailwind CSS v4, Node.js + Express, and Google Gemini 3.5-Flash.</em>
 </p>
+<p align="center">
+  <a href="https://ecotrack-ai-122123918416.asia-southeast1.run.app/">
+    <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel">
+  </a>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Development-Active-emerald?style=for-the-badge&logo=vite&logoColor=white" alt="Development Active" />
